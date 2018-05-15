@@ -18,11 +18,3 @@ Site http://ww2.uft.edu.br/index.php/ppgmcs
 | Content Cell  | Content Cell  |
 
 
- .main-container {
-    ....
-    h1 {
-      font-size: 34px;
-    }
-    h2 {
-      font-size: 30px;
-    }
