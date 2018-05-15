@@ -3,6 +3,7 @@
 
 **Início:** 2018 <br />
 **Resumo:** Mestrado Profissional iniciado em 2018 ofertado por meio de convênio ESMAT e Universidade Federal do Tocantins 
+**Aluno:** Fernando Henrique <br />
 
 
 ## Apresentação 
