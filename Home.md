@@ -1,4 +1,8 @@
-Welcome to the mestrado_modelagem_computacional_uft wiki!
+# Programa de Pós-Graduação em Modelagem Computacional de Sistemas
+## Universidade Federal do Tocantins
+![](http://ww2.uft.edu.br/images/template/brasao.png)
+
+
 
 ## Apresentação 
 
