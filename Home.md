@@ -1,6 +1,6 @@
-# Programa de Pós-Graduação em Modelagem Computacional de Sistemas
+## ![](http://ww2.uft.edu.br/images/template/brasao.png)  Programa de Pós-Graduação em Modelagem Computacional de Sistemas
+
 ## Universidade Federal do Tocantins
-![](http://ww2.uft.edu.br/images/template/brasao.png)
 
 
 
