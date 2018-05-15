@@ -1,6 +1,6 @@
-## ![](http://ww2.uft.edu.br/images/template/brasao.png)  Programa de Pós-Graduação em Modelagem Computacional de Sistemas
+## ![](http://ww2.uft.edu.br/images/template/brasao.png) Programa de Pós-Graduação em Modelagem Computacional de Sistemas
 
-## Universidade Federal do Tocantins
+Mestrado Profissional iniciado em 2018 ofertado por meio de convênio ESMAT e Universidade Federal do Tocantins
 
 
 
