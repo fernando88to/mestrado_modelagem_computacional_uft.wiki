@@ -1,7 +1,7 @@
 | ![](http://ww2.uft.edu.br/images/template/brasao.png)  | Universidade Federal do Tocantins  <br/> Programa de Pós-Graduação em Modelagem Computacional de Sistemas |
 | ------------- | ------------- |
 | Início | 2018 |
-| Resumo | Mestrado Profissional iniciado em 2018 ofertado por meio de convênio ESMAT e Universidade Federal do Tocantins |
+| Resumo | Mestrado Profissional iniciado em 2018 ofertado por meio de convênio entre a ESMAT e Universidade Federal do Tocantins |
 | Aluno | Fernando Henrique |
 
 
