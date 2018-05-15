@@ -1,7 +1,8 @@
-## ![](http://ww2.uft.edu.br/images/template/brasao.png) Programa de Pós-Graduação em Modelagem Computacional de Sistemas
+| ![](http://ww2.uft.edu.br/images/template/brasao.png)  | Universidade Federal do Tocantins  <br/> Programa de Pós-Graduação em Modelagem Computacional de Sistemas |
+| ------------- | ------------- |
 
-Mestrado Profissional iniciado em 2018 ofertado por meio de convênio ESMAT e Universidade Federal do Tocantins
-
+**Início:** 2018 <br />
+**Resumo:** Mestrado Profissional iniciado em 2018 ofertado por meio de convênio ESMAT e Universidade Federal do Tocantins 
 
 
 ## Apresentação 
@@ -11,10 +12,5 @@ Modelagem computacional é uma área de conhecimento multidisciplinar que trata 
 
 Site http://ww2.uft.edu.br/index.php/ppgmcs
 
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 
