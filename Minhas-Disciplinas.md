@@ -6,3 +6,6 @@
   * [Repositório](https://github.com/fernando88to/mestrado_modelagem_computacional_uft/tree/master/aplicacoes_estatisticas_gestao_tic/aulas)
 * Gerência de Projetos
 * Metodologia de Pesquisa
+  * Professor [David Prata](http://lattes.cnpq.br/)
+  * [Ementa](http://)
+  * [Repositório](https://github.com/fernando88to/mestrado_modelagem_computacional_uft/tree/master/metodologia_de_pesquisa)
